@@ -45,3 +45,7 @@ System Testing ทดสอบระบบทั้งหมด
 -ระบบประมวลผลธุรกรรมได้ครบถ้วน
 -ไม่มีรายการหักเงินซ้ำหรือตกหล่น
 -ATM ให้บริการได้ตามปกติ
+
+เเหล่งอ้างอิง
+-https://www.fsa.go.jp/news/newse/e20020619-1.html
+-https://www.shippai.org/fkd/en/cfen/CA1000623.html
